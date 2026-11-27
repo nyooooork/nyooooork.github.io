@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Marjorie Orenia's personal website. Information technology, software quality assurance, and event photography.">
+  <meta property="og:title" content="Marjorie Orenia | Information Technology & Software QA">
+  <meta property="og:description" content="Get to know my background, skills, and experience in software testing and photography.">
+  <meta property="og:type" content="website">
+  <title>Marjorie Orenia | Information Technology &amp; Software QA</title>
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header" id="site-header">
+    <a class="logo" href="#home" aria-label="Marjorie Orenia home">MO<span>.</span></a>
+    <nav id="navigation" aria-label="Main navigation">
+      <a class="active" href="#home" aria-current="location">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#process">Process</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-contact header-resume button button-outline" href="assets/marjorie-orenia-resume.pdf" download="Marjorie-Orenia-Resume.pdf"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#document"/></svg><span><span class="desktop-only">Download </span>Résumé</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+  </header>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="hero-glow" aria-hidden="true"></div><canvas class="hero-waves" aria-hidden="true"></canvas>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="greeting">Hello, I’m</p>
+          <h1 id="name"><span class="name-line"><span>Marjorie</span></span><span class="name-line"><span>Orenia</span></span></h1>
+          <p class="role"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"/></svg>Information Technology &amp; Software QA</p>
+          <p class="hero-description">My background is in IT, with hands-on experience in manual software testing, bug reporting, and checking how web applications work across devices and browsers.</p>
+          <div class="hero-actions"><a class="button button-white" href="#experience">View Experience</a><a class="button button-outline" href="#contact">Contact Me</a></div>
+          <a class="explore" href="#about">Scroll to explore<span class="scroll-mark" aria-hidden="true"></span></a>
+        </div>
+        <figure class="hero-figure">
+          <div class="portrait-float"><div class="image-panel"><img src="assets/marjorie.png" width="600" height="600" alt="Portrait of Marjorie Orenia" fetchpriority="high"></div></div>
+        </figure>
+      </div>
+    </section>
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="section-intro reveal"><p class="eyebrow">About me</p><h2 id="about-title">A background in IT.<br>Hands-on experience<br>in QA.</h2><p>I am a fresh graduate with a Bachelor of Science in Information Technology, majoring in Cybersecurity. I have internship experience in Quality Assurance, where I developed my technical, analytical, and problem-solving skills. I consider myself a hardworking, adaptable, and detail-oriented person who is always willing to learn. I am eager to explore new opportunities, improve my skills, and grow professionally while contributing to the success of the company.</p></div>
+        <div class="background-cards">
+          <article class="small-card reveal"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"/></svg><h3>Software QA</h3><p>Manual, functional &amp; regression testing</p></article>
+          <article class="small-card reveal"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#code"/></svg><h3>IT background</h3><p>Information Technology at TIP Manila</p></article>
+          <article class="small-card reveal"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#camera"/></svg><h3>Photography</h3><p>Events &amp; visual documentation</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">Skills &amp; tools</p><h2 id="skills-title">My technical toolkit.</h2><p>The skills I’ve used in my work, alongside the programming foundations I’m building on.</p></div>
+        <ul class="skill-grid">
+          <li class="glass-card reveal"><div class="card-title"><span class="icon-box"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><div><h3>Software testing</h3><p>Hands-on QA experience</p></div></div><p>I test functionality and user interfaces, check for regressions, and verify behaviour across browsers and devices.</p><ul class="tags"><li>Manual testing</li><li>Functional testing</li><li>Regression testing</li><li>UI/UX testing</li><li>Cross-browser testing</li></ul></li>
+          <li class="glass-card reveal"><div class="card-title"><span class="icon-box"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#document"/></svg></span><div><h3>Bug reporting</h3><p>Tracking &amp; documentation</p></div></div><p>I document software issues in Linear, verify bug fixes, and maintain QA records.</p><ul class="tags"><li>Linear</li><li>Bug documentation</li><li>Fix verification</li><li>QA documentation</li></ul></li>
+          <li class="glass-card reveal"><div class="card-title"><span class="icon-box"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#code"/></svg></span><div><h3>Web &amp; programming</h3><p>Foundations &amp; basic knowledge</p></div></div><p>I have a foundation in HTML and CSS, with basic knowledge of JavaScript, Python, and SQL.</p><ul class="tags"><li>HTML &amp; CSS</li><li>JavaScript · Basic</li><li>Python · Basic</li><li>SQL · Basic</li></ul></li>
+          <li class="glass-card reveal"><div class="card-title"><span class="icon-box"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#tools"/></svg></span><div><h3>Everyday tools</h3><p>Development &amp; productivity</p></div></div><p>My toolkit includes version control, code editing, office applications, and digital file management.</p><ul class="tags"><li>Git &amp; GitHub</li><li>VS Code</li><li>Microsoft Office</li><li>Google Workspace</li><li>Windows &amp; macOS</li></ul></li>
+        </ul>
+      </div>
+    </section>
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">My background</p><h2 id="experience-title">Experience &amp; education.</h2><p>A closer look at the work I’ve done and where I studied.</p></div>
+        <div class="experience-deck reveal">
+          <div class="deck-toolbar"><span>Explore my background</span><div class="deck-controls" hidden><button type="button" data-deck-step="-1" aria-label="Previous experience">Previous</button><span class="deck-count" aria-live="polite">1 / 4</span><button type="button" data-deck-step="1" aria-label="Next experience">Next</button></div></div>
+          <div class="experience-grid" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Work experience and education">
+          <article class="experience-card glass-card"><div class="entry-meta"><span class="entry-category">Software QA</span><span class="date">Feb – May 2026</span></div><h3>IT-QA Intern</h3><p class="organization">Gency’s Digital Trading Inc.</p><p>I performed manual testing on the Hiraya Pay web application, reported bugs in Linear, and checked that fixes worked across devices and browsers.</p><ul class="tags"><li>Hiraya Pay</li><li>Linear</li><li>Web application testing</li></ul><button class="detail-toggle" type="button" aria-expanded="false" aria-controls="details-qa">View details <span aria-hidden="true">+</span></button><div class="role-details" id="details-qa" hidden><h4>QA responsibilities</h4><ul><li>Manual testing of the Hiraya Pay web application.</li><li>UI/UX, functional, and regression testing.</li><li>Issue reporting and documentation using Linear.</li><li>Cross-device and cross-browser checks.</li><li>Bug-fix verification and QA documentation.</li></ul></div></article>
+          <article class="experience-card glass-card"><div class="entry-meta"><span class="entry-category">Photography</span><span class="date">2024 – 2026</span></div><h3>Photographer</h3><p class="organization">Open Society Organization</p><p>I photographed and filmed organizational events, managed photo and video files, and helped prepare visual content for social media and publications.</p><ul class="tags"><li>Event documentation</li><li>Photo &amp; video</li><li>Visual content</li></ul><button class="detail-toggle" type="button" aria-expanded="false" aria-controls="details-photo">View details <span aria-hidden="true">+</span></button><div class="role-details" id="details-photo" hidden><h4>Photography responsibilities</h4><ul><li>Captured photos and videos at organizational events.</li><li>Documented programs and meetings for records and reports.</li><li>Organized photo and video files.</li><li>Prepared visual content for social media and publications.</li></ul></div></article>
+          <article class="experience-card glass-card"><div class="entry-meta"><span class="entry-category">Data &amp; records</span><span class="date">2018 – 2019</span></div><h3>Data entry &amp; records</h3><p class="organization">Man Power Inc. of Asia</p><p>I entered and verified records, organized digital files, and assisted with data processing and report preparation.</p><ul class="tags"><li>Data accuracy</li><li>Digital records</li><li>Report preparation</li></ul><button class="detail-toggle" type="button" aria-expanded="false" aria-controls="details-data">View details <span aria-hidden="true">+</span></button><div class="role-details" id="details-data" hidden><h4>Data and records responsibilities</h4><ul><li>Entered and updated data in company systems.</li><li>Verified and organized records for accuracy and completeness.</li><li>Managed digital documents and files.</li><li>Assisted with data processing and report preparation.</li></ul></div></article>
+          <article class="experience-card education-card glass-card"><div class="entry-meta"><span class="entry-category">Education</span><span class="date">2021 – 2026</span></div><h3>BS in Information Technology</h3><p class="organization">Technological Institute of the Philippines – Manila</p><div class="education-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#education"/></svg><span>Information Technology</span></div><button class="detail-toggle" type="button" aria-expanded="false" aria-controls="details-education">View details <span aria-hidden="true">+</span></button><div class="role-details" id="details-education" hidden><h4>Education details</h4><ul><li>Bachelor of Science in Information Technology.</li><li>Technological Institute of the Philippines - Manila.</li><li>Education period listed in my resume: 2021-2026.</li></ul></div></article>
+          </div>
+          <div class="deck-tabs" aria-label="Choose an experience" hidden><button type="button" data-slide="0" aria-label="Show QA internship" aria-current="true">Software QA</button><button type="button" data-slide="1" aria-label="Show photography experience">Photography</button><button type="button" data-slide="2" aria-label="Show data entry experience">Data &amp; records</button><button type="button" data-slide="3" aria-label="Show education">Education</button></div>
+          <p class="deck-hint" hidden>Swipe or use the controls to browse.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section process-section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">QA workflow</p><h2 id="process-title">Testing. Documenting. Verifying.</h2><p>The practical QA activities I worked on during my internship.</p></div>
+        <ol class="process-list">
+          <li class="reveal"><span class="process-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><h3>Check the experience</h3><p>Test functionality and UI/UX, and check that the web application behaves as expected.</p></li>
+          <li class="reveal"><span class="process-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#tools"/></svg></span><h3>Try different setups</h3><p>Check the application across browsers and devices to find issues in different environments.</p></li>
+          <li class="reveal"><span class="process-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#document"/></svg></span><h3>Document the issue</h3><p>Report bugs in Linear and maintain the documentation needed to track them.</p></li>
+          <li class="reveal"><span class="process-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"/></svg></span><h3>Verify the fix</h3><p>Re-test reported issues and carry out regression checks after changes.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="section-intro reveal"><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s connect.</h2><p>For work opportunities or a conversation about my background, feel free to send me an email.</p><a class="button button-white" href="mailto:marjorieorenia.01@gmail.com">Get in Touch</a></div>
+        <div class="contact-card glass-card reveal"><span class="icon-box"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg></span><p class="eyebrow">Email</p><a class="email-link" href="mailto:marjorieorenia.01@gmail.com">marjorieorenia.01@gmail.com</a><div class="contact-interests"><p>My areas of experience</p><ul class="tags"><li>Software QA</li><li>Bug reporting</li><li>Data management</li><li>Photography</li></ul></div></div>
+      </div>
+    </section>
+  </main>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <button class="motion-toggle" type="button" aria-pressed="true" hidden><span class="motion-control-icon" aria-hidden="true">Ⅱ</span><span class="motion-control-label">Pause motion</span></button>
+  <div class="skill-tooltip" id="skill-tooltip" role="tooltip" hidden><strong></strong><span></span></div>
+  <footer class="container"><p>© 2026 Marjorie Orenia.</p><a href="#home">Back to top</a></footer>
+</body>
+</html>
